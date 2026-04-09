@@ -1,0 +1,17 @@
+// Add dark mode support
+// Branch: feature/dark-mode
+
+/**
+ * Adds dark/light theme toggle with system preference detection.
+ */
+
+const CHANGE_ID = 5;
+const FEATURE = "feature/dark-mode";
+
+function main() {
+  console.log("Implementing: Add dark mode support");
+  // TODO: implement
+  return CHANGE_ID;
+}
+
+module.exports = { main, CHANGE_ID, FEATURE };
